@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+
+# Runtime state and secrets never belong in the repo: tokens, certs and peers live in ~/.a2a.
+.a2a/
+.env
+.env.*
+*.pem
+*.key
